@@ -1,6 +1,6 @@
 ::: {.news-item}
 <span class="news-date">Dec 2026</span>
-<div class="news-content">Reviewing at [IEEE/CVF CVPR 2027](https://cvpr.thecvf.com/){target="_blank" .flj}😇.
+<div class="news-content">Reviewing at [IEEE/CVF CVPR 2027](https://cvpr.thecvf.com/){target="_blank" .flj} 😇
 </div>
 :::
 
